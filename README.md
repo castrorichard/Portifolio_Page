@@ -37,28 +37,28 @@ Aqui estão alguns registros visuais da interface finalizada em seus diferentes 
 ### Imagem 2: Seção Sobre Mim
 ![Imagem 2](2.png)
 
-### Imagem 3: Seção de Formação e Timeline
-![Imagem 3](imagens/img3.jpg)
+### Imagem 3: Seção Sobre Mim (Dark Mode)
+![Imagem 3](3.png)
 
-### Imagem 4: Portfólio de Projetos
+### Imagem 4: Seção Formação
 ![Imagem 4](4.png)
 
-### Imagem 5: Formulário de Contato
+### Imagem 5: Seção Formação (Dark Mode)
 ![Imagem 5](5.png)
 
-### Imagem 6: Rodapé e Redes Sociais
+### Imagem 6: Portifólio / Projetos
 ![Imagem 6](6.png)
 
-### Imagem 7: Modo Escuro (Dark Mode) - Visão Geral
+### Imagem 7: Portifólio / Projetos (Dark Mode)
 ![Imagem 7](7.png)
 
-### Imagem 8: Modo Escuro (Dark Mode) - Projetos
+### Imagem 8: Formulário de Contato
 ![Imagem 8](8.png)
 
-### Imagem 9: Layout Responsivo (Versão Mobile)
+### Imagem 9: Rodapé e Redes Sociais
 ![Imagem 9](9.png)
 
-### Imagem 10: Validação Dinâmica do Formulário
+### Imagem 10: Formulário de Contato c/ Mensagem de Enviado
 ![Imagem 10](10.png)
 
 ---
